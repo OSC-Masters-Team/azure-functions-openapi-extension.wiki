@@ -1,0 +1,1 @@
+### AzureFunctionOpenAPI #588 Issue 진행상황 
