@@ -37,3 +37,8 @@ public bool UseFullName { get; set; }
 ```csharp
 public virtual bool UseFullName { get; set; }
 ```
+
+
+### 2023-08-25 진행상황   
+1. type.Name을 조건에 따라 Fullname or short Name으로 Return   
+2. TypeExtensions.cs에 기존 Return type.Name 부분 존재   
